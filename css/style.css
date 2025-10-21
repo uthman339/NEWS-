@@ -1,0 +1,72 @@
+:root {
+  --pramary-red: hsl(4, 100%, 67%);
+  --blue-800: hsl(234, 29%, 20%);
+  --blue-700: hsl(235, 18%, 26%);
+  --grey: hsl(0, 0%, 58%);
+  --white: hsl(0, 0%, 100%);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: var(--white);
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+}
+
+section {
+  padding: 15px;
+}
+
+.product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.product-list div {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+}
+
+form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+form label {
+  font-weight: bold;
+}
+
+form input {
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--grey);
+}
+
+form button {
+  padding: 16px;
+  border-radius: 12px;
+  background-color: var(--blue-800);
+  border: 1px solid var(--grey);
+  color: var(--white);
+  font-weight: bold;
+}
+2
+#success-message {
+  display: none;
+}
+
+@media screen and (min-width: 376px) {
+  body {
+    background-color: var(--white);
+  }
+  main {
+    display: flex;
+    flex-direction: row-reverse;
+  }
+}
